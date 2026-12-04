@@ -1,0 +1,22 @@
+{
+ "run_id": "bridge_v1.0_llama_smoke",
+ "code": "v1.0-bridge",
+ "frozen_pipeline": "v1.0",
+ "wrapper": null,
+ "model": "meta-llama/llama-3.3-70b-instruct",
+ "temperature": 0.0,
+ "solve_temperature": 0.7,
+ "n_solves": 3,
+ "zdr": true,
+ "n_items": 5,
+ "item_ids": [
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "data": "Bridge (Wang et al., NAACL 2024), CC BY-NC 4.0; hand annotation by Meezan Chand",
+ "mock": false,
+ "started": "2026-11-08T12:50:24.029041"
+}

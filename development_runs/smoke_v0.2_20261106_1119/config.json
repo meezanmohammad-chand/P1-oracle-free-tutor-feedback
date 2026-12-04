@@ -1,0 +1,19 @@
+{
+ "run_id": "smoke_v0.2_20261106_1119",
+ "code": "v0.2",
+ "prompts": "p0.2",
+ "model": "meta-llama/llama-3.3-70b-instruct",
+ "temperature": 0.0,
+ "solve_temperature": 0.7,
+ "n_solves": 3,
+ "zdr": true,
+ "item_ids": [
+  102,
+  321,
+  673,
+  681,
+  845
+ ],
+ "mock": false,
+ "started": "2026-11-06T11:19:41.981148"
+}

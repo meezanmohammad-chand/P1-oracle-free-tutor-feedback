@@ -1,0 +1,11 @@
+{
+ "run_id": "ablation_A2_on_run1",
+ "code": "v1.1-ablation",
+ "frozen_pipeline": "v1.0",
+ "model": "meta-llama/llama-3.3-70b-instruct",
+ "ablation": "A2",
+ "drafts_from": "results.jsonl",
+ "n_problems": 250,
+ "mock": false,
+ "started": "2026-11-07T14:15:22.163394"
+}

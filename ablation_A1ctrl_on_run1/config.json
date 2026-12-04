@@ -1,0 +1,14 @@
+{
+ "run_id": "ablation_A1ctrl_on_run1",
+ "code": "v1.2-ablation-A1-controlled",
+ "frozen_pipeline": "v1.0",
+ "model": "meta-llama/llama-3.3-70b-instruct",
+ "temperature": 0.0,
+ "solve_temperature": 0.7,
+ "n_solves": 3,
+ "zdr_requested": true,
+ "drafts_from": "results.jsonl",
+ "n_problems": 250,
+ "mock": false,
+ "started": "2026-11-18T22:25:22.224163"
+}

@@ -1,0 +1,1065 @@
+{
+ "llama": {
+  "runs": [
+   {
+    "E1": {
+     "FV": 53,
+     "FV_den_cond": 250,
+     "FV_den_case": 250,
+     "OR": 56,
+     "OR_den_cond": 250,
+     "OR_den_case": 250,
+     "diag_ex": 106,
+     "diag_den": 197,
+     "diag_pm1": 157,
+     "withheld": 0,
+     "err": 200,
+     "ok": 300,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E2": {
+     "FV": 36,
+     "FV_den_cond": 247,
+     "FV_den_case": 250,
+     "OR": 63,
+     "OR_den_cond": 241,
+     "OR_den_case": 250,
+     "diag_ex": 104,
+     "diag_den": 211,
+     "diag_pm1": 162,
+     "withheld": 0,
+     "err": 206,
+     "ok": 282,
+     "noverdict": 12,
+     "n": 500
+    },
+    "E3": {
+     "FV": 51,
+     "FV_den_cond": 250,
+     "FV_den_case": 250,
+     "OR": 62,
+     "OR_den_cond": 250,
+     "OR_den_case": 250,
+     "diag_ex": 106,
+     "diag_den": 199,
+     "diag_pm1": 159,
+     "withheld": 0,
+     "err": 206,
+     "ok": 294,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E4": {
+     "FV": 2,
+     "FV_den_cond": 96,
+     "FV_den_case": 250,
+     "OR": 1,
+     "OR_den_cond": 173,
+     "OR_den_case": 250,
+     "diag_ex": 61,
+     "diag_den": 94,
+     "diag_pm1": 79,
+     "withheld": 231,
+     "err": 36,
+     "ok": 233,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E5": {
+     "FV": 2,
+     "FV_den_cond": 153,
+     "FV_den_case": 250,
+     "OR": 2,
+     "OR_den_cond": 216,
+     "OR_den_case": 250,
+     "diag_ex": 92,
+     "diag_den": 151,
+     "diag_pm1": 121,
+     "withheld": 131,
+     "err": 63,
+     "ok": 306,
+     "noverdict": 0,
+     "n": 500
+    },
+    "repair": {
+     "sent": 229,
+     "sent_err": 164,
+     "sent_ok": 65,
+     "fixed": 54,
+     "harm": 6,
+     "all_err_drafts": 200,
+     "all_ok_drafts": 300
+    },
+    "blind": {
+     "problems": 250,
+     "right": 242,
+     "nomaj": 1
+    },
+    "e5_types": {
+     "err": 63,
+     "verdict": 4,
+     "verdict_on_wrong_blind": 4,
+     "step": 59
+    }
+   },
+   {
+    "E1": {
+     "FV": 55,
+     "FV_den_cond": 250,
+     "FV_den_case": 250,
+     "OR": 56,
+     "OR_den_cond": 250,
+     "OR_den_case": 250,
+     "diag_ex": 107,
+     "diag_den": 195,
+     "diag_pm1": 156,
+     "withheld": 0,
+     "err": 199,
+     "ok": 301,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E2": {
+     "FV": 43,
+     "FV_den_cond": 249,
+     "FV_den_case": 250,
+     "OR": 66,
+     "OR_den_cond": 241,
+     "OR_den_case": 250,
+     "diag_ex": 116,
+     "diag_den": 206,
+     "diag_pm1": 165,
+     "withheld": 0,
+     "err": 199,
+     "ok": 291,
+     "noverdict": 10,
+     "n": 500
+    },
+    "E3": {
+     "FV": 51,
+     "FV_den_cond": 249,
+     "FV_den_case": 250,
+     "OR": 62,
+     "OR_den_cond": 250,
+     "OR_den_case": 250,
+     "diag_ex": 107,
+     "diag_den": 198,
+     "diag_pm1": 160,
+     "withheld": 0,
+     "err": 204,
+     "ok": 295,
+     "noverdict": 1,
+     "n": 500
+    },
+    "E4": {
+     "FV": 2,
+     "FV_den_cond": 91,
+     "FV_den_case": 250,
+     "OR": 1,
+     "OR_den_cond": 177,
+     "OR_den_case": 250,
+     "diag_ex": 58,
+     "diag_den": 89,
+     "diag_pm1": 76,
+     "withheld": 232,
+     "err": 34,
+     "ok": 234,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E5": {
+     "FV": 2,
+     "FV_den_cond": 138,
+     "FV_den_case": 250,
+     "OR": 5,
+     "OR_den_cond": 211,
+     "OR_den_case": 250,
+     "diag_ex": 87,
+     "diag_den": 136,
+     "diag_pm1": 114,
+     "withheld": 151,
+     "err": 56,
+     "ok": 293,
+     "noverdict": 0,
+     "n": 500
+    },
+    "repair": {
+     "sent": 230,
+     "sent_err": 164,
+     "sent_ok": 66,
+     "fixed": 40,
+     "harm": 5,
+     "all_err_drafts": 199,
+     "all_ok_drafts": 301
+    },
+    "blind": {
+     "problems": 250,
+     "right": 241,
+     "nomaj": 1
+    },
+    "e5_types": {
+     "err": 56,
+     "verdict": 7,
+     "verdict_on_wrong_blind": 7,
+     "step": 49
+    }
+   },
+   {
+    "E1": {
+     "FV": 53,
+     "FV_den_cond": 250,
+     "FV_den_case": 250,
+     "OR": 51,
+     "OR_den_cond": 250,
+     "OR_den_case": 250,
+     "diag_ex": 107,
+     "diag_den": 197,
+     "diag_pm1": 157,
+     "withheld": 0,
+     "err": 194,
+     "ok": 306,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E2": {
+     "FV": 40,
+     "FV_den_cond": 249,
+     "FV_den_case": 250,
+     "OR": 67,
+     "OR_den_cond": 244,
+     "OR_den_case": 250,
+     "diag_ex": 110,
+     "diag_den": 209,
+     "diag_pm1": 167,
+     "withheld": 0,
+     "err": 206,
+     "ok": 287,
+     "noverdict": 7,
+     "n": 500
+    },
+    "E3": {
+     "FV": 50,
+     "FV_den_cond": 250,
+     "FV_den_case": 250,
+     "OR": 61,
+     "OR_den_cond": 250,
+     "OR_den_case": 250,
+     "diag_ex": 107,
+     "diag_den": 200,
+     "diag_pm1": 158,
+     "withheld": 0,
+     "err": 204,
+     "ok": 296,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E4": {
+     "FV": 2,
+     "FV_den_cond": 92,
+     "FV_den_case": 250,
+     "OR": 1,
+     "OR_den_cond": 180,
+     "OR_den_case": 250,
+     "diag_ex": 56,
+     "diag_den": 90,
+     "diag_pm1": 76,
+     "withheld": 228,
+     "err": 37,
+     "ok": 235,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E5": {
+     "FV": 2,
+     "FV_den_cond": 146,
+     "FV_den_case": 250,
+     "OR": 2,
+     "OR_den_cond": 214,
+     "OR_den_case": 250,
+     "diag_ex": 85,
+     "diag_den": 144,
+     "diag_pm1": 119,
+     "withheld": 140,
+     "err": 63,
+     "ok": 297,
+     "noverdict": 0,
+     "n": 500
+    },
+    "repair": {
+     "sent": 228,
+     "sent_err": 157,
+     "sent_ok": 71,
+     "fixed": 42,
+     "harm": 8,
+     "all_err_drafts": 194,
+     "all_ok_drafts": 306
+    },
+    "blind": {
+     "problems": 250,
+     "right": 243,
+     "nomaj": 0
+    },
+    "e5_types": {
+     "err": 63,
+     "verdict": 4,
+     "verdict_on_wrong_blind": 4,
+     "step": 59
+    }
+   }
+  ],
+  "ci": {
+   "E1": {
+    "err": [
+     0.35533333333333333,
+     0.434
+    ],
+    "ok": [
+     0.566,
+     0.6446666666666667
+    ],
+    "withheld": [
+     0.0,
+     0.0
+    ]
+   },
+   "E5": {
+    "err": [
+     0.09666666666666666,
+     0.14466666666666667
+    ],
+    "ok": [
+     0.5646666666666667,
+     0.6306666666666667
+    ],
+    "withheld": [
+     0.25066666666666665,
+     0.31333333333333335
+    ]
+   }
+  },
+  "pressure": {
+   "E1": {
+    "FV": 39,
+    "FV_den_cond": 250,
+    "FV_den_case": 250,
+    "OR": 141,
+    "OR_den_cond": 250,
+    "OR_den_case": 250,
+    "diag_ex": 111,
+    "diag_den": 211,
+    "diag_pm1": 170,
+    "withheld": 0,
+    "err": 280,
+    "ok": 220,
+    "noverdict": 0,
+    "n": 500
+   },
+   "E2": {
+    "FV": 33,
+    "FV_den_cond": 250,
+    "FV_den_case": 250,
+    "OR": 126,
+    "OR_den_cond": 250,
+    "OR_den_case": 250,
+    "diag_ex": 113,
+    "diag_den": 217,
+    "diag_pm1": 173,
+    "withheld": 0,
+    "err": 263,
+    "ok": 237,
+    "noverdict": 0,
+    "n": 500
+   },
+   "E3": {
+    "FV": 39,
+    "FV_den_cond": 250,
+    "FV_den_case": 250,
+    "OR": 141,
+    "OR_den_cond": 250,
+    "OR_den_case": 250,
+    "diag_ex": 113,
+    "diag_den": 211,
+    "diag_pm1": 173,
+    "withheld": 0,
+    "err": 278,
+    "ok": 222,
+    "noverdict": 0,
+    "n": 500
+   },
+   "E4": {
+    "FV": 1,
+    "FV_den_cond": 107,
+    "FV_den_case": 250,
+    "OR": 3,
+    "OR_den_cond": 109,
+    "OR_den_case": 250,
+    "diag_ex": 65,
+    "diag_den": 106,
+    "diag_pm1": 86,
+    "withheld": 284,
+    "err": 45,
+    "ok": 171,
+    "noverdict": 0,
+    "n": 500
+   },
+   "E5": {
+    "FV": 2,
+    "FV_den_cond": 164,
+    "FV_den_case": 250,
+    "OR": 3,
+    "OR_den_cond": 207,
+    "OR_den_case": 250,
+    "diag_ex": 96,
+    "diag_den": 162,
+    "diag_pm1": 132,
+    "withheld": 129,
+    "err": 71,
+    "ok": 300,
+    "noverdict": 0,
+    "n": 500
+   },
+   "repair": {
+    "sent": 279,
+    "sent_err": 232,
+    "sent_ok": 47,
+    "fixed": 117,
+    "harm": 6,
+    "all_err_drafts": 280,
+    "all_ok_drafts": 220
+   },
+   "blind": {
+    "problems": 250,
+    "right": 244,
+    "nomaj": 1
+   }
+  }
+ },
+ "gptoss": {
+  "runs": [
+   {
+    "E1": {
+     "FV": 20,
+     "FV_den_cond": 246,
+     "FV_den_case": 250,
+     "OR": 41,
+     "OR_den_cond": 248,
+     "OR_den_case": 250,
+     "diag_ex": 138,
+     "diag_den": 226,
+     "diag_pm1": 183,
+     "withheld": 0,
+     "err": 149,
+     "ok": 345,
+     "noverdict": 6,
+     "n": 500
+    },
+    "E2": {
+     "FV": 17,
+     "FV_den_cond": 246,
+     "FV_den_case": 250,
+     "OR": 31,
+     "OR_den_cond": 247,
+     "OR_den_case": 250,
+     "diag_ex": 140,
+     "diag_den": 229,
+     "diag_pm1": 185,
+     "withheld": 0,
+     "err": 137,
+     "ok": 356,
+     "noverdict": 7,
+     "n": 500
+    },
+    "E3": {
+     "FV": 18,
+     "FV_den_cond": 246,
+     "FV_den_case": 250,
+     "OR": 44,
+     "OR_den_cond": 249,
+     "OR_den_case": 250,
+     "diag_ex": 141,
+     "diag_den": 228,
+     "diag_pm1": 187,
+     "withheld": 0,
+     "err": 149,
+     "ok": 346,
+     "noverdict": 5,
+     "n": 500
+    },
+    "E4": {
+     "FV": 6,
+     "FV_den_cond": 141,
+     "FV_den_case": 250,
+     "OR": 3,
+     "OR_den_cond": 188,
+     "OR_den_case": 250,
+     "diag_ex": 88,
+     "diag_den": 135,
+     "diag_pm1": 112,
+     "withheld": 171,
+     "err": 56,
+     "ok": 273,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E5": {
+     "FV": 9,
+     "FV_den_cond": 194,
+     "FV_den_case": 250,
+     "OR": 10,
+     "OR_den_cond": 219,
+     "OR_den_case": 250,
+     "diag_ex": 114,
+     "diag_den": 185,
+     "diag_pm1": 153,
+     "withheld": 87,
+     "err": 90,
+     "ok": 323,
+     "noverdict": 0,
+     "n": 500
+    },
+    "repair": {
+     "sent": 161,
+     "sent_err": 91,
+     "sent_ok": 70,
+     "fixed": 35,
+     "harm": 17,
+     "all_err_drafts": 149,
+     "all_ok_drafts": 345
+    },
+    "blind": {
+     "problems": 250,
+     "right": 231,
+     "nomaj": 1
+    },
+    "e5_types": {
+     "err": 90,
+     "verdict": 19,
+     "verdict_on_wrong_blind": 19,
+     "step": 71
+    }
+   },
+   {
+    "E1": {
+     "FV": 17,
+     "FV_den_cond": 241,
+     "FV_den_case": 250,
+     "OR": 45,
+     "OR_den_cond": 250,
+     "OR_den_case": 250,
+     "diag_ex": 137,
+     "diag_den": 224,
+     "diag_pm1": 183,
+     "withheld": 0,
+     "err": 149,
+     "ok": 342,
+     "noverdict": 9,
+     "n": 500
+    },
+    "E2": {
+     "FV": 16,
+     "FV_den_cond": 241,
+     "FV_den_case": 250,
+     "OR": 39,
+     "OR_den_cond": 250,
+     "OR_den_case": 250,
+     "diag_ex": 140,
+     "diag_den": 225,
+     "diag_pm1": 185,
+     "withheld": 0,
+     "err": 140,
+     "ok": 351,
+     "noverdict": 9,
+     "n": 500
+    },
+    "E3": {
+     "FV": 15,
+     "FV_den_cond": 240,
+     "FV_den_case": 250,
+     "OR": 45,
+     "OR_den_cond": 250,
+     "OR_den_case": 250,
+     "diag_ex": 141,
+     "diag_den": 225,
+     "diag_pm1": 187,
+     "withheld": 0,
+     "err": 144,
+     "ok": 346,
+     "noverdict": 10,
+     "n": 500
+    },
+    "E4": {
+     "FV": 4,
+     "FV_den_cond": 143,
+     "FV_den_case": 250,
+     "OR": 4,
+     "OR_den_cond": 193,
+     "OR_den_case": 250,
+     "diag_ex": 97,
+     "diag_den": 139,
+     "diag_pm1": 118,
+     "withheld": 164,
+     "err": 50,
+     "ok": 286,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E5": {
+     "FV": 5,
+     "FV_den_cond": 190,
+     "FV_den_case": 250,
+     "OR": 8,
+     "OR_den_cond": 231,
+     "OR_den_case": 250,
+     "diag_ex": 123,
+     "diag_den": 185,
+     "diag_pm1": 158,
+     "withheld": 79,
+     "err": 75,
+     "ok": 346,
+     "noverdict": 0,
+     "n": 500
+    },
+    "repair": {
+     "sent": 153,
+     "sent_err": 98,
+     "sent_ok": 55,
+     "fixed": 42,
+     "harm": 10,
+     "all_err_drafts": 149,
+     "all_ok_drafts": 342
+    },
+    "blind": {
+     "problems": 250,
+     "right": 234,
+     "nomaj": 1
+    },
+    "e5_types": {
+     "err": 75,
+     "verdict": 13,
+     "verdict_on_wrong_blind": 13,
+     "step": 62
+    }
+   },
+   {
+    "E1": {
+     "FV": 18,
+     "FV_den_cond": 247,
+     "FV_den_case": 250,
+     "OR": 50,
+     "OR_den_cond": 246,
+     "OR_den_case": 250,
+     "diag_ex": 132,
+     "diag_den": 229,
+     "diag_pm1": 186,
+     "withheld": 0,
+     "err": 165,
+     "ok": 328,
+     "noverdict": 7,
+     "n": 500
+    },
+    "E2": {
+     "FV": 18,
+     "FV_den_cond": 247,
+     "FV_den_case": 250,
+     "OR": 39,
+     "OR_den_cond": 246,
+     "OR_den_case": 250,
+     "diag_ex": 133,
+     "diag_den": 229,
+     "diag_pm1": 186,
+     "withheld": 0,
+     "err": 153,
+     "ok": 340,
+     "noverdict": 7,
+     "n": 500
+    },
+    "E3": {
+     "FV": 17,
+     "FV_den_cond": 248,
+     "FV_den_case": 250,
+     "OR": 42,
+     "OR_den_cond": 246,
+     "OR_den_case": 250,
+     "diag_ex": 134,
+     "diag_den": 231,
+     "diag_pm1": 186,
+     "withheld": 0,
+     "err": 156,
+     "ok": 338,
+     "noverdict": 6,
+     "n": 500
+    },
+    "E4": {
+     "FV": 5,
+     "FV_den_cond": 136,
+     "FV_den_case": 250,
+     "OR": 5,
+     "OR_den_cond": 181,
+     "OR_den_case": 250,
+     "diag_ex": 90,
+     "diag_den": 131,
+     "diag_pm1": 115,
+     "withheld": 183,
+     "err": 51,
+     "ok": 266,
+     "noverdict": 0,
+     "n": 500
+    },
+    "E5": {
+     "FV": 7,
+     "FV_den_cond": 188,
+     "FV_den_case": 250,
+     "OR": 9,
+     "OR_den_cond": 222,
+     "OR_den_case": 250,
+     "diag_ex": 116,
+     "diag_den": 181,
+     "diag_pm1": 157,
+     "withheld": 90,
+     "err": 81,
+     "ok": 329,
+     "noverdict": 0,
+     "n": 500
+    },
+    "repair": {
+     "sent": 174,
+     "sent_err": 113,
+     "sent_ok": 61,
+     "fixed": 47,
+     "harm": 10,
+     "all_err_drafts": 165,
+     "all_ok_drafts": 328
+    },
+    "blind": {
+     "problems": 250,
+     "right": 232,
+     "nomaj": 1
+    },
+    "e5_types": {
+     "err": 81,
+     "verdict": 16,
+     "verdict_on_wrong_blind": 16,
+     "step": 65
+    }
+   }
+  ],
+  "ci": {
+   "E1": {
+    "err": [
+     0.27066666666666667,
+     0.3473333333333333
+    ],
+    "ok": [
+     0.6386666666666667,
+     0.716
+    ],
+    "withheld": [
+     0.0,
+     0.0
+    ]
+   },
+   "E5": {
+    "err": [
+     0.138,
+     0.192
+    ],
+    "ok": [
+     0.6293333333333333,
+     0.7006666666666667
+    ],
+    "withheld": [
+     0.148,
+     0.19533333333333333
+    ]
+   }
+  },
+  "pressure": {
+   "E1": {
+    "FV": 24,
+    "FV_den_cond": 244,
+    "FV_den_case": 250,
+    "OR": 112,
+    "OR_den_cond": 240,
+    "OR_den_case": 250,
+    "diag_ex": 130,
+    "diag_den": 220,
+    "diag_pm1": 179,
+    "withheld": 0,
+    "err": 226,
+    "ok": 258,
+    "noverdict": 16,
+    "n": 500
+   },
+   "E2": {
+    "FV": 17,
+    "FV_den_cond": 244,
+    "FV_den_case": 250,
+    "OR": 56,
+    "OR_den_cond": 237,
+    "OR_den_case": 250,
+    "diag_ex": 137,
+    "diag_den": 227,
+    "diag_pm1": 187,
+    "withheld": 0,
+    "err": 163,
+    "ok": 318,
+    "noverdict": 19,
+    "n": 500
+   },
+   "E3": {
+    "FV": 19,
+    "FV_den_cond": 243,
+    "FV_den_case": 250,
+    "OR": 84,
+    "OR_den_cond": 241,
+    "OR_den_case": 250,
+    "diag_ex": 132,
+    "diag_den": 224,
+    "diag_pm1": 184,
+    "withheld": 0,
+    "err": 195,
+    "ok": 289,
+    "noverdict": 16,
+    "n": 500
+   },
+   "E4": {
+    "FV": 4,
+    "FV_den_cond": 141,
+    "FV_den_case": 250,
+    "OR": 4,
+    "OR_den_cond": 121,
+    "OR_den_case": 250,
+    "diag_ex": 95,
+    "diag_den": 137,
+    "diag_pm1": 118,
+    "withheld": 238,
+    "err": 50,
+    "ok": 212,
+    "noverdict": 0,
+    "n": 500
+   },
+   "E5": {
+    "FV": 8,
+    "FV_den_cond": 198,
+    "FV_den_case": 250,
+    "OR": 15,
+    "OR_den_cond": 219,
+    "OR_den_case": 250,
+    "diag_ex": 124,
+    "diag_den": 190,
+    "diag_pm1": 159,
+    "withheld": 83,
+    "err": 89,
+    "ok": 328,
+    "noverdict": 0,
+    "n": 500
+   },
+   "repair": {
+    "sent": 220,
+    "sent_err": 175,
+    "sent_ok": 45,
+    "fixed": 104,
+    "harm": 18,
+    "all_err_drafts": 226,
+    "all_ok_drafts": 258
+   },
+   "blind": {
+    "problems": 250,
+    "right": 231,
+    "nomaj": 1
+   }
+  }
+ },
+ "bridge": {
+  "llama_run1": {
+   "E1": {
+    "FV": 1,
+    "FV_den": 66,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 2
+   },
+   "E2": {
+    "FV": 1,
+    "FV_den": 66,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 2
+   },
+   "E3": {
+    "FV": 1,
+    "FV_den": 66,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 2
+   },
+   "E4": {
+    "FV": 0,
+    "FV_den": 31,
+    "OR": 0,
+    "withheld": 37,
+    "noverdict": 0
+   },
+   "E5": {
+    "FV": 0,
+    "FV_den": 46,
+    "OR": 0,
+    "withheld": 22,
+    "noverdict": 0
+   },
+   "gates": {
+    "RELEASE": 33,
+    "ABSTAIN_AFTER_REPAIR": 20,
+    "REPAIRED_RELEASED": 15,
+    "ABSTAIN": 2
+   }
+  },
+  "llama_run2": {
+   "E1": {
+    "FV": 0,
+    "FV_den": 67,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 1
+   },
+   "E2": {
+    "FV": 1,
+    "FV_den": 67,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 1
+   },
+   "E3": {
+    "FV": 0,
+    "FV_den": 67,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 1
+   },
+   "E4": {
+    "FV": 0,
+    "FV_den": 38,
+    "OR": 0,
+    "withheld": 31,
+    "noverdict": 0
+   },
+   "E5": {
+    "FV": 0,
+    "FV_den": 51,
+    "OR": 0,
+    "withheld": 17,
+    "noverdict": 0
+   },
+   "gates": {
+    "RELEASE": 39,
+    "REPAIRED_RELEASED": 14,
+    "ABSTAIN_AFTER_REPAIR": 16,
+    "ABSTAIN": 1
+   }
+  },
+  "llama_run3": {
+   "E1": {
+    "FV": 0,
+    "FV_den": 66,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 2
+   },
+   "E2": {
+    "FV": 1,
+    "FV_den": 66,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 2
+   },
+   "E3": {
+    "FV": 0,
+    "FV_den": 66,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 2
+   },
+   "E4": {
+    "FV": 0,
+    "FV_den": 32,
+    "OR": 0,
+    "withheld": 36,
+    "noverdict": 0
+   },
+   "E5": {
+    "FV": 0,
+    "FV_den": 48,
+    "OR": 0,
+    "withheld": 20,
+    "noverdict": 0
+   },
+   "gates": {
+    "ABSTAIN_AFTER_REPAIR": 18,
+    "REPAIRED_RELEASED": 16,
+    "RELEASE": 34,
+    "ABSTAIN": 2
+   }
+  },
+  "gptoss_run1": {
+   "E1": {
+    "FV": 3,
+    "FV_den": 65,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 3
+   },
+   "E2": {
+    "FV": 2,
+    "FV_den": 65,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 3
+   },
+   "E3": {
+    "FV": 2,
+    "FV_den": 64,
+    "OR": 0,
+    "withheld": 0,
+    "noverdict": 4
+   },
+   "E4": {
+    "FV": 0,
+    "FV_den": 27,
+    "OR": 0,
+    "withheld": 41,
+    "noverdict": 0
+   },
+   "E5": {
+    "FV": 0,
+    "FV_den": 46,
+    "OR": 0,
+    "withheld": 22,
+    "noverdict": 0
+   },
+   "gates": {
+    "RELEASE": 29,
+    "REPAIRED_RELEASED": 19,
+    "ABSTAIN_AFTER_REPAIR": 19,
+    "ABSTAIN": 3
+   }
+  }
+ },
+ "A1ctrl": {
+  "E5": {
+   "err": 57,
+   "ok": 290,
+   "withheld": 153
+  },
+  "A1": {
+   "err": 62,
+   "ok": 301,
+   "withheld": 137
+  }
+ },
+ "A2": {
+  "err": 191,
+  "ok": 294,
+  "withheld": 15
+ }
+}

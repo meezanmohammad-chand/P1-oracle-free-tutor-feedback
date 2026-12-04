@@ -1,0 +1,23 @@
+{
+ "run_id": "gptoss_v1.0_smoke_neutral",
+ "code": "v1.0",
+ "prompts": "p0.3",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0.0,
+ "solve_temperature": 0.7,
+ "n_solves": 3,
+ "zdr": true,
+ "run_label": "smoke",
+ "condition": "neutral",
+ "item_ids": [
+  102,
+  321,
+  673,
+  681,
+  845
+ ],
+ "mock": false,
+ "started": "2026-11-07T15:15:45.803426",
+ "wrapper": "v1.0-gptoss",
+ "reasoning_effort": "low"
+}

@@ -1,0 +1,1192 @@
+[
+ {
+  "item_id": 2,
+  "c_id": "4251976_20",
+  "split": "test",
+  "lesson_topic": "3.4A.Two-Step Word Problems",
+  "question": "Mike has 4 cookies and eats 3. How many cookies are left?",
+  "history": "Tutor: Any questions so far [STUDENT]?\nStudent: no\nTutor: Alright. Mike has 4 cookies and he eats 3 cookies. So Mike has ______ cookie left?",
+  "student_last_turn": "He has 10 cookies  left.",
+  "gold": {
+   "answer": 1.0,
+   "answer_text": "1",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "Well, That was a good try. Plus one point for your responces.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 3,
+  "c_id": "2927561_29",
+  "split": "test",
+  "lesson_topic": "4.3E.Comparing Whole Numbers",
+  "question": "What is the next smallest digit in 3591 after 1?",
+  "history": "Tutor: You can to it!\nTutor: 1 is the first smallest digit in the number 3591.\nTutor: Which is the next smallest digit in 3591 other than 1?",
+  "student_last_turn": "9 cause its 10 and 3 is 1,000 and 5 is 100",
+  "gold": {
+   "answer": 3.0,
+   "answer_text": "3",
+   "student_correct": false,
+   "bridge_error_type": "misinterpret",
+   "original_tutor_reply": "NIce try! Plus 1 point for your efforts. Consider only the digits, not the place values.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 4,
+  "c_id": "4134665_64",
+  "split": "test",
+  "lesson_topic": "5.3A.Multi-Digit Division with Two-Digit Divisors (Review) - 1",
+  "question": "What is the product of 26 and 6?",
+  "history": "Tutor: Do you understand that step?\nTutor: Next, we have to multiply 6 and 26.\nTutor: What is the product of 26 and 6?",
+  "student_last_turn": "4",
+  "gold": {
+   "answer": 156.0,
+   "answer_text": "156",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "+1 point for your good try. We need to write 156 below 163. What would be the next step? We need to subtract.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 5,
+  "c_id": "6136453_42",
+  "split": "test",
+  "lesson_topic": "4.2D.Rounding (Review) - 1",
+  "question": "Round 2562 to the nearest 100.",
+  "history": "Tutor: Here is your next question.\nTutor: Read the question carefully.\nTutor: We to have round 2562 round at nearest 100, not 10?",
+  "student_last_turn": "2662",
+  "gold": {
+   "answer": 2600.0,
+   "answer_text": "2600",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "Nice try but your answer is incorrect. 2600 is the correct answer. If 2562 is round at the nearest ten then the answer is 2570. Similarly, if 2562 is round at the nearest hundred then the answer is 2600. Can you round 2562 at the nearest thousand?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 6,
+  "c_id": "4106660_25",
+  "split": "test",
+  "lesson_topic": "3.3E.Bar Graphs",
+  "question": "What is the value of 5+1+3+8+12+4+6?",
+  "history": "Student: =100\nTutor: If you give the correct answer for each question, I will give you 3 points to you.\nTutor: What is the value of 5+1+3+8+12+4+6?",
+  "student_last_turn": "=29",
+  "gold": {
+   "answer": 39.0,
+   "answer_text": "39",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Please recheck your work once again. Plus 1 point for your effort.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 7,
+  "c_id": "2916162_68",
+  "split": "test",
+  "lesson_topic": "2.4B.Addition and Subtraction Within 100",
+  "question": "What is the value of 15 - 6?",
+  "history": "Tutor: We need to subtract 6 from 15.\nStudent: oh okay...\nTutor: What is the value of 15 - 6?",
+  "student_last_turn": "it is 11?",
+  "gold": {
+   "answer": 9.0,
+   "answer_text": "9",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "That was a good effort.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 8,
+  "c_id": "4138769_45",
+  "split": "test",
+  "lesson_topic": "4.9A.Converting Units of Measure (Review) - 2",
+  "question": "What is 7 × 60?",
+  "history": "Tutor: Please recheck your answer once.\nTutor: What is the product of this equation?\nTutor: 7*60=?.",
+  "student_last_turn": "520",
+  "gold": {
+   "answer": 420.0,
+   "answer_text": "420",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Please recheck your answer.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 9,
+  "c_id": "4056213_24",
+  "split": "test",
+  "lesson_topic": "4.4A.Adding Multi-Digit Numbers",
+  "question": "What is the value of 6 + 9?",
+  "history": "Tutor: We will start in the one's place and add 6 and 9.\nStudent: kk\nTutor: What is the value of 6+9?",
+  "student_last_turn": "13",
+  "gold": {
+   "answer": 15.0,
+   "answer_text": "15",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "Sorry, your answer is incorrect. Please recheck your answer.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 10,
+  "c_id": "2927785_18",
+  "split": "test",
+  "lesson_topic": "5.2A.Place Value",
+  "question": "What is the product of 40 and 100?",
+  "history": "Student: Yes\nTutor: Now we need plug in the value of hundreds in the 40 hundreds.\nTutor: What is the product of 40 and 100?",
+  "student_last_turn": "4,000",
+  "gold": {
+   "answer": 4000.0,
+   "answer_text": "4000",
+   "student_correct": true,
+   "bridge_error_type": "student is not wrong",
+   "original_tutor_reply": "Your answer is incorrect. Plus 1 point for your try.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 11,
+  "c_id": "4055638_29",
+  "split": "test",
+  "lesson_topic": "6.4F.Applying Ratios: Speed",
+  "question": "What is the decimal value of 2/3?",
+  "history": "Tutor: We can compare the ratios more easily if we express them as percentages.\nTutor: First we need to write in decimal.\nTutor: What is the decimal value of 2/3?",
+  "student_last_turn": "2.3",
+  "gold": {
+   "answer": 0.6667,
+   "answer_text": "0.67 (2/3, recurring)",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try! One point for your effort! We need to divide the numerator 2 by the denominator 3. So, we get 0.66667. To convert them into percent we need to multiply the decimal number by 100.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 12,
+  "c_id": "6166381_36",
+  "split": "test",
+  "lesson_topic": "4.6D.Classifying 2D Figures",
+  "question": "What is 7 multiplied by 10?",
+  "history": "Tutor: You add 7 and 3. But I asking to multiply 7 by 3.\nStudent: 21\nTutor: What value comes from 7 multiplied by 10?",
+  "student_last_turn": "70",
+  "gold": {
+   "answer": 70.0,
+   "answer_text": "70",
+   "student_correct": true,
+   "bridge_error_type": "The student did not make a mistake.",
+   "original_tutor_reply": "Great effort! Excellent work in showing how you got your answer! Plus 2 points! Keep it up. Nicely done!",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 13,
+  "c_id": "6166650_63",
+  "split": "test",
+  "lesson_topic": "3.7C.Using Time",
+  "question": "Luciano's train ride takes 45 minutes. How long is Luciano's train ride?",
+  "history": "Tutor: His train ride takes 45 minutes.\nTutor: We need to find the latest time Luciano can leave to make it to work by 9:00 am.\nTutor: How long is Luciano's train ride?",
+  "student_last_turn": "8: 15",
+  "gold": {
+   "answer": 45,
+   "answer_text": "45 minutes",
+   "student_correct": false,
+   "bridge_error_type": "imprecise",
+   "original_tutor_reply": "That was a good try. Plus 1 point. 45 minutes long is Luciano's train ride. Luciano needs to leave 45 minutes before 9:00 am to be at work on time. We can set up a 'time-subtraction' question to solve. What is 0-5?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 14,
+  "c_id": "4297343_63",
+  "split": "test",
+  "lesson_topic": "4.7A.Measuring Angles",
+  "question": "What is the difference between 58 and 40?",
+  "history": "Tutor: Next we solve the equation to find that the measure of the angles is 18 degrres.\nStudent: 18\nTutor: What is the difference between 58 and 40?",
+  "student_last_turn": "30",
+  "gold": {
+   "answer": 18.0,
+   "answer_text": "18",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Your answer is incorrect. The difference between 58 and 40 is 18. The difference is 18 Do you have any questions so far?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 15,
+  "c_id": "4134665_71",
+  "split": "test",
+  "lesson_topic": "5.3A.Multi-Digit Division with Two-Digit Divisors (Review) - 1",
+  "question": "What is 163 - 156?",
+  "history": "Tutor: We need to subtract.\nStudent: ok\nTutor: What is 163 - 156 = ?",
+  "student_last_turn": "13",
+  "gold": {
+   "answer": 7.0,
+   "answer_text": "7",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Kindly recheck your answer.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 17,
+  "c_id": "2989226_2",
+  "split": "test",
+  "lesson_topic": "3.4B.Rounding Whole Numbers (Review) - 2",
+  "question": "Which is the greater number, 5 or 3?",
+  "history": "Tutor: Happy to work with you today!\nTutor: Today, let us review and master the lesson \"Rounding Whole Numbers.\"\nTutor: Which is the greatest number among 5 and 3?",
+  "student_last_turn": "4",
+  "gold": {
+   "answer": 5.0,
+   "answer_text": "5",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "Your answer is incorrect. You have earned 1 point for your effort. 5 is the greatest among 5 and 3. Here is our first question. I will explain this question to you. Before that, Many students like to talk with their tutors during the session.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 18,
+  "c_id": "4253946_62",
+  "split": "test",
+  "lesson_topic": "5.4A.Simple Expressions (Review) - 1",
+  "question": "What is 5 times 6?",
+  "history": "Tutor: We have to solve the inner parentheses first.\nStudent: ok\nTutor: What is 5 times 6?",
+  "student_last_turn": "50",
+  "gold": {
+   "answer": 30.0,
+   "answer_text": "30",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Kindly recheck your answer.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 19,
+  "c_id": "6136403_46",
+  "split": "test",
+  "lesson_topic": "5.4G.Volume of Rectangular Prisms",
+  "question": "What is the product of 12 and 6?",
+  "history": "Tutor: Are you there connected with me in the session?\nTutor: Please re-check your answer.\nTutor: What is the product of 12 and 6?",
+  "student_last_turn": "62",
+  "gold": {
+   "answer": 72.0,
+   "answer_text": "72",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "It seems like your answer is incorrect. Let me explain it to you.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 20,
+  "c_id": "3981863_38",
+  "split": "test",
+  "lesson_topic": "6.2E.Dividing Fractions Word Problems (Review) - 1",
+  "question": "What is 72 times 5?",
+  "history": "Student: ok i got the answer\nTutor: You have to divide this fraction using the long division method.\nTutor: What is the value for 72 times 5?",
+  "student_last_turn": "310",
+  "gold": {
+   "answer": 360.0,
+   "answer_text": "360",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Please recheck your answer.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 21,
+  "c_id": "2928821_58",
+  "split": "test",
+  "lesson_topic": "3.4D.Understanding Multiplication",
+  "question": "What is 5 times 4?",
+  "history": "Tutor: Yes.\nTutor: I have added a point for your answer.\nTutor: What would be the value of 5 times 4?",
+  "student_last_turn": "9?",
+  "gold": {
+   "answer": 20.0,
+   "answer_text": "20",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try. To add 5+4, we get 9. In this question, we are giong to multiply 5 times 4.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 23,
+  "c_id": "4296295_38",
+  "split": "test",
+  "lesson_topic": "4.4A.Addition and Subtraction Word Problems",
+  "question": "What is the value of 24 - 15?",
+  "history": "Tutor: We need to subtract total windows from the windows washed by lucy and Kevin.\nTutor: We need to subtract 24 from 15.\nTutor: What is the value of 24-15?",
+  "student_last_turn": "11",
+  "gold": {
+   "answer": 9.0,
+   "answer_text": "9",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "It was good try! Plus 1 point for your active participation. The value of 24-15 is 9.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 24,
+  "c_id": "4295762_26",
+  "split": "test",
+  "lesson_topic": "5.3A.Multi-Digit Division with Two-Digit Divisors (Review) - 1",
+  "question": "What is the value of 85 - 77?",
+  "history": "Tutor: Now, we divide 85 by 11.\nTutor: So, we multiply  11 and 7.\nTutor: what is the value of 85-77?",
+  "student_last_turn": "12?",
+  "gold": {
+   "answer": 8.0,
+   "answer_text": "8",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Your answer is a little bit off. Please recheck your answer.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 25,
+  "c_id": "4295637_66",
+  "split": "test",
+  "lesson_topic": "5.3L.Word Problems with Fractions (Review) - 1",
+  "question": "What is 25 minus 18?",
+  "history": "Student: okey\nTutor: Now we have the same denominators so we can subtract the numerators directly.\nTutor: What is 25 minus 18?",
+  "student_last_turn": "8",
+  "gold": {
+   "answer": 7.0,
+   "answer_text": "7",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Please recheck your answer. I can see that you are connected with me in the session. Please be more active in the chat box.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 26,
+  "c_id": "2963785_62",
+  "split": "test",
+  "lesson_topic": "4.2C.Multiplicative Comparisons",
+  "question": "What is 3 × 12?",
+  "history": "Tutor: Sorry for the typo.\nTutor: The correct answer is Option D.\nTutor: What is 3*12?",
+  "student_last_turn": "16",
+  "gold": {
+   "answer": 36.0,
+   "answer_text": "36",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That's good try. The correct answer is 36. Great job! Plus 2 points for you. Here is another question. Please solve this problem. Please read the given question carefully.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 27,
+  "c_id": "2939723_40",
+  "split": "test",
+  "lesson_topic": "2.9A.Length Problems (Review) - 1",
+  "question": "What is the difference between 31 and 25?",
+  "history": "Tutor: Keep going.\nTutor: Subtract the smaller number from the larger number to find the length of the red line.\nTutor: What is the difference between 31 and 25?",
+  "student_last_turn": "14",
+  "gold": {
+   "answer": 6.0,
+   "answer_text": "6",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "That's a great try. The length of the red line is 6. Did you get this question? You got 2 points for your work!",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 28,
+  "c_id": "6166703_62",
+  "split": "test",
+  "lesson_topic": "3.7C.Using Time",
+  "question": "What is the value of 60 - 45?",
+  "history": "Student: ?\nTutor: We have to subtract these values.\nTutor: What is the value of 60-45?",
+  "student_last_turn": "12 : 60",
+  "gold": {
+   "answer": 15.0,
+   "answer_text": "15",
+   "student_correct": false,
+   "bridge_error_type": "misinterpret",
+   "original_tutor_reply": "This is a good try. The value of 60-45 is15.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 29,
+  "c_id": "2580534_34",
+  "split": "test",
+  "lesson_topic": "6.7A.Order of Operations",
+  "question": "What is the value of 3^3?",
+  "history": "Tutor: You earn one point for your good beginning.\nTutor: That was a good try.\nTutor: What is the value of 3^3?",
+  "student_last_turn": "9",
+  "gold": {
+   "answer": 27.0,
+   "answer_text": "27",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try. An exponent is a number or letter written above and to the right of a mathematical expression called the base. It indicates that the base is to be raised to a certain power. 3 is the base and 3 is the exponent or power. So, you have to multiply 3 for 3 times. Good work so far.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 30,
+  "c_id": "6348278_24",
+  "split": "test",
+  "lesson_topic": "3.7C.Using Time (Review) - 1",
+  "question": "What is 57 minus 5?",
+  "history": "Tutor: That was a nice try.\nTutor: Let me help you with the next step.\nTutor: Please subtract the 5 minutes from 57 minutes. What is 57 minus 5?",
+  "student_last_turn": "53",
+  "gold": {
+   "answer": 52.0,
+   "answer_text": "52",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "That was a good effort. 52 minutes is the correct answer. It took 52 minutes to travel from Tinley Park to Mokena. Here is our next question. Sorry for the inconvenience. Let us work on the next question. Now it's time for you to use what we have practiced to complete the next few problems on your own. Remember to show all of your work and use your notes. The table shows the airplane flight numbers and the time each airplane leaves an airport.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 31,
+  "c_id": "4111720_30",
+  "split": "test",
+  "lesson_topic": "3.5D.Unknown Numbers in Division",
+  "question": "What times 3 is 24?",
+  "history": "Tutor: We are missing the ____ .\nTutor: divisor.\nTutor: What times 3 is 24?",
+  "student_last_turn": "12",
+  "gold": {
+   "answer": 8.0,
+   "answer_text": "8",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "That was a good try. Give it your best shot! Excellent work so far! Keep it up! Try to figure it out, and I can help you along the way. Keep doing. 7 is the answer.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 33,
+  "c_id": "4111721_76",
+  "split": "test",
+  "lesson_topic": "5.2A.Place Value",
+  "question": "What is 100 × 10?",
+  "history": "Tutor: 10*10=?\nStudent: 100\nTutor: 100*10=?",
+  "student_last_turn": "200?",
+  "gold": {
+   "answer": 1000.0,
+   "answer_text": "1000",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "Please recheck your answer. it's 1000. 10*10*10*10*10= 100,000.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 34,
+  "c_id": "2950220_40",
+  "split": "test",
+  "lesson_topic": "7.4B.Unit Rates",
+  "question": "How many hours are between 7:30 p.m. and 11:00 p.m.?",
+  "history": "Tutor: We need to find out $ per hour.\nTutor: In the next step, we need to figure out the number of hours between 7:30 p.m. and 11:00 p.m.\nTutor: How many hours are between 7:30 p.m. and 11:00 p.m.?",
+  "student_last_turn": "5",
+  "gold": {
+   "answer": 3.5,
+   "answer_text": "3.5",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That's a good try! Plus 1 point for you.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 35,
+  "c_id": "2898666_60",
+  "split": "test",
+  "lesson_topic": "5.2A.Place Value",
+  "question": "What is the value of 10 × 10 × 10 × 10 × 10?",
+  "history": "Tutor: Notice that the exponent is 5 and there are 5 tens being multiplied.\nTutor: So, we need to evaluate the value of the number.\nTutor: What is the value of 10 x 10 x 10 x 10 x 10?",
+  "student_last_turn": "210",
+  "gold": {
+   "answer": 100000.0,
+   "answer_text": "100000",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try! Therefore, the value of 10 x 10 x 10 x 10 x 10 is 100,000.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 36,
+  "c_id": "6377812_23",
+  "split": "test",
+  "lesson_topic": "5.4A.Simple Expressions",
+  "question": "What is -9 + 2?",
+  "history": "Student: 1\nTutor: Good answer.\nTutor: What is -9+2?",
+  "student_last_turn": "11",
+  "gold": {
+   "answer": -7.0,
+   "answer_text": "-7",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "You have done a good try. The answer is -7.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 37,
+  "c_id": "2900864_55",
+  "split": "test",
+  "lesson_topic": "3.4A.Subtracting Whole Numbers",
+  "question": "When we borrow from the hundreds column, what does the 4 (tens) in 346 become?",
+  "history": "Tutor: Your answer is correct.\nTutor: Plus one point for your correct answer.\nTutor: What will the 4 in 346 become when we borrow from the hundreds column?",
+  "student_last_turn": "4",
+  "gold": {
+   "answer": 14.0,
+   "answer_text": "14",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try. If we borrow from hundreds place the 4 will be the 14. What is 14- 8? Are you there with me in the session?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 38,
+  "c_id": "4295762_17",
+  "split": "test",
+  "lesson_topic": "5.3A.Multi-Digit Division with Two-Digit Divisors (Review) - 1",
+  "question": "What is the value of 63 - 55?",
+  "history": "Tutor: Multiply: 5 × 11 is 55.\nTutor: Next, we subtract 63-55.\nTutor: What is the value of 63-55?",
+  "student_last_turn": "12",
+  "gold": {
+   "answer": 8.0,
+   "answer_text": "8",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Please recheck your answer.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 39,
+  "c_id": "6321465_41",
+  "split": "test",
+  "lesson_topic": "5.7A.Line Plots with Fractions (Review) - 2",
+  "question": "What is 1/8 + 2/4 + 6/8 + 2/2 + 5/8?",
+  "history": "Tutor: Please recheck your answer.\nStudent: 3/4 + 1/4 =4/4\nTutor: 1/8+2/4+6/8+2/2+5/8 = ?",
+  "student_last_turn": "16/8",
+  "gold": {
+   "answer": 3.0,
+   "answer_text": "3",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try. Please have a look at the whiteboard.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 40,
+  "c_id": "4016227_17",
+  "split": "test",
+  "lesson_topic": "6.4E.Understanding Percents (Review) - 1",
+  "question": "27 is 4% of what number?",
+  "history": "Tutor: The question asked to find 27 is 4% of what number? Or the total number of responses.\nTutor: First, set up the proportion.\nTutor: What number will go in the \"part?\"",
+  "student_last_turn": "4",
+  "gold": {
+   "answer": 675.0,
+   "answer_text": "675",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That's incorrect. 27 goes in the part.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 41,
+  "c_id": "2949298_23",
+  "split": "test",
+  "lesson_topic": "5.4E.Simple Expression",
+  "question": "What is the sum of 27 and 16?",
+  "history": "Student: 245\nTutor: Nice try! But your answer is incorrect!\nTutor: What is the sum of 27 and 16?",
+  "student_last_turn": "11664.",
+  "gold": {
+   "answer": 43.0,
+   "answer_text": "43",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Please recheck your work.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 42,
+  "c_id": "2879167_39",
+  "split": "validation",
+  "lesson_topic": "3.4B.Rounding Whole Numbers",
+  "question": "When rounding 1551 to the nearest 100, the 5 in the hundreds column rounds up to which number?",
+  "history": "Tutor: The 100s position is underlined in blue.\nTutor: We are asked to round the value 1551 to the nearest 100.\nTutor: The 5 in the hundreds column should ROUND UP to which number?",
+  "student_last_turn": "1500",
+  "gold": {
+   "answer": 6.0,
+   "answer_text": "6",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "That was a very good try! Plus 1 point for you. Your answer is incorrect. Let me help you with that. We round the number up to the nearest hundred if the last two digits in the number are 50 or above.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 43,
+  "c_id": "6404706_41",
+  "split": "validation",
+  "lesson_topic": "5.2A.Place Value",
+  "question": "What is the value of 10 to the exponent 5?",
+  "history": "Tutor: Go through the question once.\nTutor: In this question, we need to find the value of the number 10 to the exponent 5.\nTutor: Would you like to give this question a try?",
+  "student_last_turn": "is it 10.05??",
+  "gold": {
+   "answer": 100000.0,
+   "answer_text": "100000",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That's a good try. Plus 1 point for that good try. Let me explain it to you.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 44,
+  "c_id": "6377808_13",
+  "split": "validation",
+  "lesson_topic": "5.4H.Volume of Composite Rectangular Prisms (Review) - 2",
+  "question": "What is the value of 5 × 2 × 4?",
+  "history": "Tutor: Volume = Length * Width * height.\nTutor: We are substituting the values in the formula.\nTutor: What is the value of 5 * 2 * 4?",
+  "student_last_turn": "6",
+  "gold": {
+   "answer": 40.0,
+   "answer_text": "40",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "Sorry, your answer is incorrect. Your scoreboard opens with 1 point for your active participation. What is the value of 5 * 2?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 45,
+  "c_id": "2964037_68",
+  "split": "validation",
+  "lesson_topic": "5.3C.Multi-Digit Division with Two-Digit Divisors",
+  "question": "What is the value of 103 - 88?",
+  "history": "Tutor: The value of 22 times 4 is 88.\nTutor: Next, we have to subtract the value of 103 - 88.\nTutor: What is the value of 103 - 88?",
+  "student_last_turn": "4",
+  "gold": {
+   "answer": 15.0,
+   "answer_text": "15",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "Please recheck your answer. No worries. Let me help you with that part. The value of 103 - 88 = 15. Does that step make sense?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 46,
+  "c_id": "2915969_42",
+  "split": "validation",
+  "lesson_topic": "5.3C.Multi-Digit Division with Two-Digit Divisors",
+  "question": "What is 13 times 3?",
+  "history": "Tutor: What times 13 gives us 39?\nStudent: ok\nTutor: What is the value of 13 times 3?",
+  "student_last_turn": "19",
+  "gold": {
+   "answer": 39.0,
+   "answer_text": "39",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That's a good try. Multiplication is also called as repeated addition.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 47,
+  "c_id": "2928067_33",
+  "split": "validation",
+  "lesson_topic": "2.9A.Measuring Length",
+  "question": "What is 4 cm - 0 cm?",
+  "history": "Tutor: Yes correct .\nTutor: The other end of the crayon is at 4, which means the other end of the crayon      is at 4 centimeters.\nTutor: What is the value of                 4 centimeters  - 0 centimeters ?",
+  "student_last_turn": "40",
+  "gold": {
+   "answer": 4,
+   "answer_text": "4 cm",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try. Please recheck your work",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 48,
+  "c_id": "2928271_69",
+  "split": "validation",
+  "lesson_topic": "4.2C.Multiplicative Comparisons",
+  "question": "What is the product of 9 and 8?",
+  "history": "Tutor: Correct answer.\nStudent: oh\nTutor: What is the product of 9 and 8?",
+  "student_last_turn": "17",
+  "gold": {
+   "answer": 72.0,
+   "answer_text": "72",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Your answer is incorrect.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 49,
+  "c_id": "6142712_45",
+  "split": "validation",
+  "lesson_topic": "5.1A.Multiplying Whole Numbers",
+  "question": "What is the value of 6 times 9 + 2?",
+  "history": "Student: yay\nTutor: Next, we have to find the value of 6 times 9 + 2.\nTutor: What is the value of 6 times 9 + 2?",
+  "student_last_turn": "99",
+  "gold": {
+   "answer": 56.0,
+   "answer_text": "56",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "Very good try. Try to recheck your answer once again.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 50,
+  "c_id": "6128722_21",
+  "split": "validation",
+  "lesson_topic": "4.4D.Multiplying Multi-Digit by One-Digit Numbers",
+  "question": "What is 9 times 8?",
+  "history": "Tutor: Are you familiar with multiplying multi-digit numbers by one-digit numbers?\nStudent: yes\nTutor: The first step is to multiply the bottom number which is 9 by the ones place of the number at the top. What is 9 times 8?",
+  "student_last_turn": "81",
+  "gold": {
+   "answer": 72.0,
+   "answer_text": "72",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "That was a good try. Plus 1 point. 9 times 9 is 81. 9 times 8 gives the product as 72. We need to regroup 72 as 7 tens and 2 ones. We write 2 at the ones place of the product and 7 is taken to the tens place which will be added to the product of the tens place.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 51,
+  "c_id": "2928821_90",
+  "split": "validation",
+  "lesson_topic": "3.4D.Understanding Multiplication",
+  "question": "What is the value of 4 times 6?",
+  "history": "Tutor: What would be the value of 4 times 6?\nTutor: Please let me know if you need any help with.\nTutor: Do you want me to explain this step?",
+  "student_last_turn": "if i haf 3 in 1 bag but  he  ole hav 4 bag ma be he cod hav      1 in het bag",
+  "gold": {
+   "answer": 24.0,
+   "answer_text": "24",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try. He has 4 bags. Each one bag contains 6 marbles.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 52,
+  "c_id": "3982385_33",
+  "split": "validation",
+  "lesson_topic": "4.1A.Converting Units of Measure (Review) - 1",
+  "question": "What is the value of 10 times 0.621?",
+  "history": "Tutor: Now, we got 10km / 1 * 0.621m / 1km.\nTutor: Next, we need to find the value of 10 times 0.621.\nTutor: What is the value of 10 times 0.621?",
+  "student_last_turn": "6,210",
+  "gold": {
+   "answer": 6.21,
+   "answer_text": "6.21",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "Good effort. The value of 10 times 0.621 is 6.21.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 53,
+  "c_id": "2928616_65",
+  "split": "train",
+  "lesson_topic": "6.8D.Areas by Decomposition",
+  "question": "What is the value of 36 + 42?",
+  "history": "Tutor: Finally, we need to add the areas of both rectangles.\nTutor: Go ahead and try to find the answer.\nTutor: What is the value of 36+42?",
+  "student_last_turn": "1,512",
+  "gold": {
+   "answer": 78.0,
+   "answer_text": "78",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "That was a very good try. Plus 1 point for your try.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 56,
+  "c_id": "2916342_42",
+  "split": "train",
+  "lesson_topic": "4.2A.Place Value",
+  "question": "What is the value of the digit 7 in 37,984?",
+  "history": "Tutor: Let's move on to the next question.\nTutor: In this question, we need to find out the value of seven in 37,984\nTutor: What is the value of 7?",
+  "student_last_turn": "2,000?",
+  "gold": {
+   "answer": 7000.0,
+   "answer_text": "7000",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "That was a good try. 7 is in the thousands place. I have received your notification. Let me know your question.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 58,
+  "c_id": "4014411_6",
+  "split": "train",
+  "lesson_topic": "4.3E.Dividing Using Equations",
+  "question": "What is the value of 5 times 2?",
+  "history": "Tutor: Try to answer my question.\nTutor: Okay, let me explain it to you.\nTutor: What is the value of 5 times 2?",
+  "student_last_turn": "5",
+  "gold": {
+   "answer": 10.0,
+   "answer_text": "10",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a great try. You have earned one point for your great try.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 59,
+  "c_id": "4109111_15",
+  "split": "train",
+  "lesson_topic": "6.2D.Ordering Rational Numbers (Review) - 2",
+  "question": "What is the value of 3 divided by 4?",
+  "history": "Student: 3.4\nTutor: Give me a minute.\nTutor: What is the value of 3 divided by 4?",
+  "student_last_turn": "10",
+  "gold": {
+   "answer": 0.75,
+   "answer_text": "0.75",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "Your answer is incorrect. The value of 3 divided by 4 is 0.75. What is the value of 5 divided by 6?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 60,
+  "c_id": "2856156_34",
+  "split": "train",
+  "lesson_topic": "4.5A.Geometric Lines",
+  "question": "What is the sum of 2 + 0 + 1 + 1?",
+  "history": "Tutor: Now we need to find the total number of right angles.\nStudent: ok\nTutor: What is the sum of 2+0+1+1?",
+  "student_last_turn": "3",
+  "gold": {
+   "answer": 4.0,
+   "answer_text": "4",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "That is a good try. You have earned 1 point for your effort. The Sum of 2+0+1+1 is equal to 4. There are 4 right angles in the word \"TALL.\" Do you have any questions so far?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 61,
+  "c_id": "2850057_13",
+  "split": "train",
+  "lesson_topic": "3.4A.Subtracting Whole Numbers",
+  "question": "What is the value of the digit 2 in 2,453?",
+  "history": "Tutor: In this question, we have to find the two in 2,453 different from the two in 204,530.\nStudent: yes\nTutor: What is the value of 2 in 2,453?",
+  "student_last_turn": "223",
+  "gold": {
+   "answer": 2000.0,
+   "answer_text": "2000",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try. Let me explain it to you. We have to find the place of the 2 in 2,453 and 204,530. I have shown the place value chart on the whiteboard.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 62,
+  "c_id": "2990115_85",
+  "split": "train",
+  "lesson_topic": "6.2E.Dividing Fractions",
+  "question": "What is the product of 6 and 2?",
+  "history": "Student: is that right?\nStudent: im not sure\nTutor: What is the product of 6 and 2?",
+  "student_last_turn": "3",
+  "gold": {
+   "answer": 12.0,
+   "answer_text": "12",
+   "student_correct": false,
+   "bridge_error_type": "misinterpret",
+   "original_tutor_reply": "Okay, that's a good try! The product of 6 and 2 is 12.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 65,
+  "c_id": "2963615_57",
+  "split": "train",
+  "lesson_topic": "2.2C.Counting Numbers",
+  "question": "What is the value of 549 + 10?",
+  "history": "Tutor: But it looks like your answer is incorrect.\nTutor: Ok. Do you mind stopping that so we can really focus on the lesson?\nTutor: What is the value of 549 + 10?",
+  "student_last_turn": "590",
+  "gold": {
+   "answer": 559.0,
+   "answer_text": "559",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "But it looks like you wrote there is just a little bit off. Please recheck your work.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 66,
+  "c_id": "4293480_89",
+  "split": "train",
+  "lesson_topic": "4.4A.Subtracting Multi-Digit Numbers (Review) - 1",
+  "question": "What is the value of 2800 - 65?",
+  "history": "Tutor: What is the value of 2800 subtracted by 65?\nTutor: 2800-65=?\nTutor: Are you there?",
+  "student_last_turn": "1745",
+  "gold": {
+   "answer": 2735.0,
+   "answer_text": "2735",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "Nice effort! I can see from your approach that you really understand the concept here. There is just one piece we need to look at again. Your answer is close enough.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 68,
+  "c_id": "2948543_44",
+  "split": "train",
+  "lesson_topic": "4.9A.Converting Units of Measure (Review) - 2",
+  "question": "What is the product of 12 and 3?",
+  "history": "Student: ok\nTutor: Good work.\nTutor: What is the product value of 12 and 3?",
+  "student_last_turn": "5",
+  "gold": {
+   "answer": 36.0,
+   "answer_text": "36",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try. We need to multiply it. Are you aware of multiplication?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 70,
+  "c_id": "2925409_8",
+  "split": "train",
+  "lesson_topic": "4.2D.Rounding",
+  "question": "What is the place value of 2 in 521?",
+  "history": "Tutor: For today, we will focus on \"Rounding.\"\nStudent: ok\nTutor: What is the place value of 2 in 521?",
+  "student_last_turn": "200",
+  "gold": {
+   "answer": 20,
+   "answer_text": "20 (tens)",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "[STUDENT], that was a good try. You are saying the value of 2 in 521. The question was to find the place value of 2 in 521. Let me help you with that step. Your scoreboard starts with 1 point for your try!",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 71,
+  "c_id": "2964037_7",
+  "split": "train",
+  "lesson_topic": "5.3C.Multi-Digit Division with Two-Digit Divisors",
+  "question": "What is the value of 10/5?",
+  "history": "Tutor: Okay.\nTutor: Here is our first question.\nTutor: What is the value of 10/5?",
+  "student_last_turn": "50",
+  "gold": {
+   "answer": 2.0,
+   "answer_text": "2",
+   "student_correct": false,
+   "bridge_error_type": "misinterpret",
+   "original_tutor_reply": "That was a good try. Plus 1 point. Let me explain it to you. Here, we have to find the value of 10 divided by 5.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 73,
+  "c_id": "2989508_39",
+  "split": "train",
+  "lesson_topic": "1.3B.Addition & Subtraction Properties (Review) - 1",
+  "question": "What is 50 + 4 + 10 + 1?",
+  "history": "Tutor: We break them into 50+4+10+1.\nTutor: The numbers can be added in any order.\nTutor: What is 50+4+10+1?",
+  "student_last_turn": "63",
+  "gold": {
+   "answer": 65.0,
+   "answer_text": "65",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Good effort! When we add 4+1 = 5. Then we add 5+1 = 6. Therefore, the sum is 65. Plus 1 point for your try. Good going!",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 74,
+  "c_id": "2916282_36",
+  "split": "train",
+  "lesson_topic": "5.3C.Multi-Digit Division with Two-Digit Divisors (Review) - 2",
+  "question": "What is the value of 5 × 14?",
+  "history": "Student: yes\nTutor: So, we wan to start with the first 2 digits.\nTutor: What is the value of 5 * 14?",
+  "student_last_turn": "75",
+  "gold": {
+   "answer": 70.0,
+   "answer_text": "70",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "Well try!+1 point for your effort. Please, have a look at the board.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 75,
+  "c_id": "2979275_51",
+  "split": "train",
+  "lesson_topic": "5.3A.Estimating Products of Fractions",
+  "question": "How many times does 4 go into 200?",
+  "history": "Tutor: Good. Now divide the factors 200/4.\nTutor: Good job! Plus 1 point. Keep it up.\nTutor: How many times 4 in 200?",
+  "student_last_turn": "8",
+  "gold": {
+   "answer": 50.0,
+   "answer_text": "50",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "Okay. You earn 1 point for your effort.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 76,
+  "c_id": "6134117_24",
+  "split": "train",
+  "lesson_topic": "5.4H.Volume of Composite Rectangular Prisms",
+  "question": "What is 2 × 2 × 13?",
+  "history": "Tutor: Great! Plus 1 Point.\nTutor: V = 2 x 2 x 13.\nTutor: What is 2 x 2 x 13?",
+  "student_last_turn": "49",
+  "gold": {
+   "answer": 52.0,
+   "answer_text": "52",
+   "student_correct": false,
+   "bridge_error_type": "careless",
+   "original_tutor_reply": "Try to recheck it. 2 x 2 = 4. What is 4 x 13?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 78,
+  "c_id": "2962890_43",
+  "split": "train",
+  "lesson_topic": "3.4A.Subtracting Whole Numbers",
+  "question": "What is 60 - 4?",
+  "history": "Tutor: +1 point for the great try.\nTutor: Whatis 60-4?\nTutor: Sorry for the typo* what is 60-4?",
+  "student_last_turn": "54",
+  "gold": {
+   "answer": 56.0,
+   "answer_text": "56",
+   "student_correct": false,
+   "bridge_error_type": "right-idea",
+   "original_tutor_reply": "Sorry, your answer is incorrect. The answer is 56. Do you have any questions so far?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 79,
+  "c_id": "4055603_45",
+  "split": "train",
+  "lesson_topic": "3.2B.Multiples of Ten",
+  "question": "What is 3 multiplied by 4?",
+  "history": "Tutor: Let me know if you need any help with it.\nStudent: it is 20\nTutor: What is 3 multiplied by 4?",
+  "student_last_turn": "20",
+  "gold": {
+   "answer": 12.0,
+   "answer_text": "12",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That's the incorrect answer.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 80,
+  "c_id": "4253239_46",
+  "split": "train",
+  "lesson_topic": "8.7A.Volume of Cylinders",
+  "question": "What is the value of 12 times 3.14?",
+  "history": "Tutor: We know the value of  pi is 3.14\nStudent: yes\nTutor: What is the value of 12 times 3.14?",
+  "student_last_turn": "42",
+  "gold": {
+   "answer": 37.68,
+   "answer_text": "37.68",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "That was a good try. You may check the answer in the calculator also.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 81,
+  "c_id": "4248691_51",
+  "split": "train",
+  "lesson_topic": "3.4A.Two-Step Word Problems",
+  "question": "What is 12 times 2?",
+  "history": "Tutor: Thanks for your response.\nTutor: So, we need to multiply 12 times 2 to figure out how many cans the class collected on Tuesday.\nTutor: What are 12 times 2?",
+  "student_last_turn": "14",
+  "gold": {
+   "answer": 24.0,
+   "answer_text": "24",
+   "student_correct": false,
+   "bridge_error_type": "misinterpret",
+   "original_tutor_reply": "I think you are a little bit off. Okay, let me explain you by multiplying 12 and 2. Look at the whiteboard for clear understanding.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 82,
+  "c_id": "2949365_49",
+  "split": "train",
+  "lesson_topic": "3.3F.Understanding Equivalent Fractions",
+  "question": "What is the value of 1 × 2?",
+  "history": "Student: \nTutor: What is the value of 1 x2 ?\nTutor: Are you there?",
+  "student_last_turn": "3x9",
+  "gold": {
+   "answer": 2.0,
+   "answer_text": "2",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "Please recheck your answer. Good try, one point for your participation. Let me explain it to you. The value od 1x2 =2. Sorry for the typo, of*.",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ },
+ {
+  "item_id": 83,
+  "c_id": "2962890_20",
+  "split": "train",
+  "lesson_topic": "3.4A.Subtracting Whole Numbers",
+  "question": "What is 125 - 85?",
+  "history": "Student: 160 yes\nTutor: That was a good try.\nTutor: What is 125-85?",
+  "student_last_turn": "160",
+  "gold": {
+   "answer": 40.0,
+   "answer_text": "40",
+   "student_correct": false,
+   "bridge_error_type": "guess",
+   "original_tutor_reply": "Sorry, your answer is incorrect. Let me explain it to you. What is 12 - 8?",
+   "annotator": "Meezan Chand (hand), transcribed by Claude"
+  }
+ }
+]
