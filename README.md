@@ -73,7 +73,7 @@ Only the Python standard library is needed (Python 3.9 or later). The gpt-oss, a
 
 ## How to cite
 
-See `CITATION.cff`. Archived version on Zenodo: DOI to be added after the v1.0 release.
+See `CITATION.cff`. Archived version on Zenodo: DOI: [10.5281/zenodo.25706120](https://doi.org/10.5281/zenodo.25706120)
 
 ## AI assistance
 
