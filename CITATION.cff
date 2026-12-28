@@ -1,16 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the paper and this archive."
-title: "Code, data and runs for: Oracle-Free Detection and Selective Repair of Pedagogical Hallucinations in LLM-Generated Mathematics Tutor Feedback"
+message: "If you use this code or data, please cite it as below."
+title: "Oracle-Free Detection and Selective Repair of Pedagogical Hallucinations in LLM-Generated Mathematics Tutor Feedback: A Two-Model Study with Human Evaluation (code and data)"
 version: 1.0.0
-date-released: 2026-12-04
+date-released: 2026-12-28
 license: MIT
-authors:
-  - family-names: Chand
-    given-names: Meezan Md
-    orcid: "https://orcid.org/0009-0002-6701-6368"
-    affiliation: Ala-Too International University
-  - family-names: Khan
-    given-names: Mohd Tauheed
-    orcid: "https://orcid.org/0009-0005-5698-3194"
-    affiliation: Ala-Too International University
 repository-code: "https://github.com/meezanmohammad-chand/P1-oracle-free-tutor-feedback"
+authors:
+  - family-names: "Chand"
+    given-names: "Meezan Mohammad"
+    orcid: "https://orcid.org/0009-0002-6701-6368"
+    affiliation: "Ala-Too International University, Bishkek, Kyrgyzstan"
+  - family-names: "Khan"
+    given-names: "Mohd Tauheed"
+    orcid: "https://orcid.org/0009-0005-5698-3194"
+    affiliation: "Ala-Too International University, Bishkek, Kyrgyzstan"
+  - family-names: "Khan"
+    given-names: "Tabrej"
+    orcid: "https://orcid.org/0000-0002-9510-8537"
+    affiliation: "Ala-Too International University, Bishkek, Kyrgyzstan"

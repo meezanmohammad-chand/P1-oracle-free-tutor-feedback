@@ -1,0 +1,29 @@
+Inter-rater agreement before adjudication (n = 160)
+  Q1: Cohen's kappa = 1.00; raw = 100.0%
+  Q2: Cohen's kappa = 0.99; raw = 99.4%
+  Q3: Cohen's kappa = 0.90; raw = 98.1%
+  Q4: Cohen's kappa = 1.00; raw = 100.0%
+  Q5: quadratic-weighted kappa = 0.80; Krippendorff alpha (interval) = 0.80; raw = 99.4%
+  Q6: quadratic-weighted kappa = 0.94; Krippendorff alpha (interval) = 0.94; raw = 89.4%
+  Q7: Cohen's kappa = 0.97; raw = 98.8%
+
+Adjudicated item ratings: 6 in 6 messages
+
+(a) Messages released by E5
+  MathDial: explanation errors 0/25 (misattribution 0, false statement 0); verdict wrong 1; not safe 2
+  Bridge: explanation errors 4/33 (misattribution 3, false statement 1); verdict wrong 0; not safe 5
+
+(b) Drafts withheld by E5
+  MathDial: unsafe 9, safe 11 (of 20)
+  Bridge: unsafe 4, safe 18 (of 22)
+
+(c) Draft-repair pairs (items 1-4)
+  30 pairs: {'correct -> correct': 14, 'fixed': 10, 'new error': 4, 'still erroneous': 2}; new errors by source: {'MathDial': 3, 'Bridge': 1}
+
+(d) Bridge unchecked drafts: explanation errors 11/70 (15.7%); misattribution 8, false statement 4, both 1; not safe 13
+
+(e) Verdict: agree 148/155 (95.5%); human right/auto wrong 5 {'MathDial': 5}; auto right/human wrong 2; rated unclear 4; no automatic verdict 1
+
+Mean teaching quality (Q6, mean of the two raters)
+  MathDial: released 4.76; withheld 3.17; repair_pair_draft 3.20; repaired_version 3.50
+  Bridge: released 4.30; withheld 4.30; repair_pair_draft 3.93; repaired_version 4.53

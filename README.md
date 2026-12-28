@@ -2,9 +2,9 @@
 
 Code, data and run outputs for the paper:
 
-> M. M. Chand and M. T. Khan, "Oracle-Free Detection and Selective Repair of Pedagogical Hallucinations in LLM-Generated Mathematics Tutor Feedback: A Two-Model Study with Human Evaluation," submitted to *IEEE Access*, 2026.
+> M. M. Chand, M. T. Khan, and T. Khan, "Oracle-Free Detection and Selective Repair of Pedagogical Hallucinations in LLM-Generated Mathematics Tutor Feedback: A Two-Model Study with Human Evaluation," submitted to *IEEE Access*, 2026.
 
-Authors: Meezan Md Chand (ORCID 0009-0002-6701-6368) and Mohd Tauheed Khan (ORCID 0009-0005-5698-3194), Ala-Too International University, Bishkek, Kyrgyzstan.
+Authors: Meezan Mohammad Chand (ORCID 0009-0002-6701-6368), Mohd Tauheed Khan (ORCID 0009-0005-5698-3194) and Tabrej Khan (ORCID 0000-0002-9510-8537), Department of Computer Science, Faculty of Engineering and Informatics, Ala-Too International University, Bishkek, Kyrgyzstan.
 
 ## What this repository contains
 
@@ -20,6 +20,7 @@ Authors: Meezan Md Chand (ORCID 0009-0002-6701-6368) and Mohd Tauheed Khan (ORCI
 | `development_runs/` | Smoke tests, pilots and a discarded first gpt-oss run. These are **not** used for any reported result; they are kept for transparency. |
 | `analysis/` | Scripts that recompute the reported numbers from the run folders. |
 | `annotation/Bridge_annotation_P1_v2_filled.xlsx` | Annotation sheet for the Bridge items (labels used for the Bridge evaluation). |
+| `human_rating/` | Blinded human evaluation of 160 tutor messages: rated items, both raters' answers (anonymised), transcription logs, adjudication, the key linking each message to its source, final ratings and the analysis script. See `human_rating/README.md`. |
 
 Each run folder contains:
 - `config.json`: the run settings;
@@ -43,6 +44,13 @@ python3 analysis/results_tables_v2.py   # -> analysis/results_tables_v2.json (Re
 python3 analysis/tests_holm_v2.py       # -> analysis/tests_holm_v2.md (McNemar tests, Holm correction)
 ```
 
+Human-evaluation statistics (agreement table and analyses a–e):
+
+```bash
+cd human_rating
+python3 analyse_human_rating.py         # output should match expected_output.txt
+```
+
 `analysis/analyse.py` is an earlier analysis kept for transparency. Its A1/A2 rows are estimates that were later replaced by the executed ablation runs.
 
 ## Re-running the pipeline (needs an API key)
@@ -61,12 +69,12 @@ Only the Python standard library is needed (Python 3.9 or later). The gpt-oss, a
 ## Licences
 
 - Code: MIT License (see `LICENSE`).
-- Data and run outputs: see `DATA_LICENSES.md`. The Bridge-derived files are for **non-commercial use only**.
+- Data and run outputs: see `DATA_LICENSES.md`. The Bridge-derived files (including the Bridge items in `human_rating/`) are for **non-commercial use only**.
 
 ## How to cite
 
-See `CITATION.cff`. The archived version of this repository has a Zenodo DOI: TODO (add after the first release).
+See `CITATION.cff`. Archived version on Zenodo: DOI to be added after the v1.0 release.
 
 ## AI assistance
 
-Parts of the code and the analysis scripts were written with the help of an AI assistant (Claude, Anthropic). The authors checked and ran all code and are responsible for it.
+The code, the analysis scripts and the human-rating materials were prepared with the help of an AI assistant (Claude, Anthropic), under the authors' direction. The authors checked and ran all code, verified the transcribed ratings against the paper forms, and are responsible for the content of this repository.
