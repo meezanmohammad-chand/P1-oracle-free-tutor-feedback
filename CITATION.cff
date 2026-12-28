@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 title: "Oracle-Free Detection and Selective Repair of Pedagogical Hallucinations in LLM-Generated Mathematics Tutor Feedback: A Two-Model Study with Human Evaluation (code and data)"
-version: 1.0.0 'doi: "10.5281/zenodo.25706120"
+version: 1.0.0
+doi: "10.5281/zenodo.25706120"
 date-released: 2026-12-28
 license: MIT
 repository-code: "https://github.com/meezanmohammad-chand/P1-oracle-free-tutor-feedback"
